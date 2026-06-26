@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Study</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #0a0a0f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Georgia', serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 3rem 2rem;
+      max-width: 680px;
+      width: 100%;
+    }
+
+    .icon {
+      font-size: 64px;
+      margin-bottom: 2rem;
+      display: block;
+    }
+
+    .headline {
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      font-weight: 700;
+      color: #f0ede6;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .headline span {
+      color: #c8a96e;
+    }
+
+    .subtext {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: #888880;
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      font-style: italic;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: #c8a96e;
+      margin: 0 auto 2.5rem;
+      border-radius: 2px;
+    }
+
+    .reminder {
+      font-size: 0.8rem;
+      color: #555550;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+
+    .dots {
+      margin: 2rem 0 1rem;
+      color: #2a2a28;
+      font-size: 1.2rem;
+      letter-spacing: 0.3rem;
+    }
+
+    .quote {
+      font-size: clamp(0.95rem, 2vw, 1.1rem);
+      color: #6a6a65;
+      font-style: italic;
+      border-left: 2px solid #2a2a25;
+      padding-left: 1.25rem;
+      text-align: left;
+      max-width: 400px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .quote cite {
+      display: block;
+      font-size: 0.8rem;
+      color: #444440;
+      margin-top: 0.5rem;
+      font-style: normal;
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span class="icon">📖</span>
+    <h1 class="headline">Go back to<br><span>studying.</span></h1>
+    <p class="subtext">This site isn't your goal. Your goal is your parents.</p>
+    <div class="divider"></div>
+    <p class="reminder">You blocked this for a reason</p>
+    <div class="dots">· · ·</div>
+    <blockquote class="quote">
+      "The secret of getting ahead is getting started."
+      <cite>— Mark Twain</cite>
+    </blockquote>
+  </div>
+
+</body>
+</html>
